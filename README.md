@@ -1,12 +1,15 @@
-<div align="left">
+<div align="center">
+  <img src="./hero.svg" width="100%" alt="Rachit Sharma — Frontend Developer" />
+</div>
 
-# Rachit Sharma
-**Frontend Developer & Full-Stack AI Builder** · B.Tech CSE (Data Science) @ PSIT Kanpur '28
+<br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-rachit1512-181717?style=flat-square&logo=github)](https://github.com/rachit1512)
-[![LeetCode](https://img.shields.io/badge/LeetCode-rachit__1512-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/rachit_1512)
-[![Location](https://img.shields.io/badge/Kanpur%2C%20India-000000?style=flat-square&logo=googlemaps&logoColor=white)](#)
-[![Views](https://komarev.com/ghpvc/?username=rachit1512&label=Views&color=181717&style=flat-square)](#)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-rachit1512-030504?style=for-the-badge&logo=github&logoColor=00FF87)](https://github.com/rachit1512)
+[![LeetCode](https://img.shields.io/badge/LeetCode-rachit__1512-030504?style=for-the-badge&logo=leetcode&logoColor=00FF87)](https://leetcode.com/u/rachit_1512)
+[![Location](https://img.shields.io/badge/Kanpur%2C%20India-030504?style=for-the-badge&logo=googlemaps&logoColor=4ADE80)](#)
+[![Views](https://komarev.com/ghpvc/?username=rachit1512&label=VIEWS&color=00FF87&style=for-the-badge)](#)
 
 </div>
 
@@ -29,18 +32,18 @@
     <td width="42%" valign="top">
       <h3>Core Stack</h3>
       <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-030504?style=for-the-badge&logo=react&logoColor=00FF87" />
+        <img src="https://img.shields.io/badge/TypeScript-030504?style=for-the-badge&logo=typescript&logoColor=00FF87" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-030504?style=for-the-badge&logo=tailwind-css&logoColor=4ADE80" />
+        <img src="https://img.shields.io/badge/JavaScript-030504?style=for-the-badge&logo=javascript&logoColor=00FF87" />
+        <img src="https://img.shields.io/badge/Vite-030504?style=for-the-badge&logo=vite&logoColor=4ADE80" />
+        <img src="https://img.shields.io/badge/Node.js-030504?style=for-the-badge&logo=nodedotjs&logoColor=00FF87" />
+        <img src="https://img.shields.io/badge/Supabase-030504?style=for-the-badge&logo=supabase&logoColor=00FF87" />
+        <img src="https://img.shields.io/badge/Firebase-030504?style=for-the-badge&logo=firebase&logoColor=4ADE80" />
+        <img src="https://img.shields.io/badge/Python-030504?style=for-the-badge&logo=python&logoColor=00FF87" />
+        <img src="https://img.shields.io/badge/Java-030504?style=for-the-badge&logo=openjdk&logoColor=4ADE80" />
+        <img src="https://img.shields.io/badge/OpenCV-030504?style=for-the-badge&logo=opencv&logoColor=00FF87" />
+        <img src="https://img.shields.io/badge/Vercel-030504?style=for-the-badge&logo=vercel&logoColor=00FF87" />
       </p>
     </td>
   </tr>
@@ -93,11 +96,12 @@
 ### GitHub Activity
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=rachit1512&show_icons=true&theme=default&hide_border=true&title_color=000000&icon_color=000000&text_color=333333" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rachit1512&layout=compact&theme=default&hide_border=true&title_color=000000&text_color=333333" alt="Top Languages" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=rachit1512&show_icons=true&hide_border=true&bg_color=030504&title_color=00FF87&icon_color=00FF87&text_color=A7F3D0" alt="GitHub Stats" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rachit1512&layout=compact&hide_border=true&bg_color=030504&title_color=00FF87&text_color=A7F3D0" alt="Top Languages" />
 </div>
 
 <div align="center">
   <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rachit1512&theme=default&hide_border=true&ring=000000&fire=000000&currStreakLabel=000000" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rachit1512&hide_border=true&background=030504&stroke=10B981&ring=00FF87&fire=00FF87&currStreakLabel=00FF87&sideLabels=A7F3D0&dates=6EE7B7&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 </div>
+
